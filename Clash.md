@@ -1,5 +1,3 @@
-## Clash
-
 ** 文档待更新和补充**
 
 ### ClashX / ClashX Pro
