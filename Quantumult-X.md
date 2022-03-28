@@ -1,5 +1,3 @@
-## Quantumult X
-
 1. 运行 Quantumult X，点击右下角的 风车 图标
 2. 弹出的 "Settings" 菜单中，拉至最下，点击 "Misc Settings"
 3. 在 "Misc Settings" 中找到 "GeoLite2" 区域，点击右侧的 "SOURCE" 按钮
